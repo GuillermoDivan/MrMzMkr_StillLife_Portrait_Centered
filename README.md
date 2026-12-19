@@ -19,7 +19,7 @@ Start a still life with the green frame and crosshair in the middle of the scree
 
 1. Close the game. In the installation folder, open `EP9\TSBin`. You should see `Sims2EP9.exe` there.
 2. Check whether you already use an ASI loader. If other ASI mods work, keep your existing loader. For a new setup, the tested configuration uses the **Win32** version of [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader#installation) as `winmm.dll` beside the executable. The loader is a separate dependency. Avoid overwriting an existing DLL or adding a second loader.
-3. Copy `MrMzMkr_StillLife_Pictures_Centered.asi` beside `Sims2EP9.exe`. If upgrading from `MrMzmkr_Viewfinder.asi`, remove the old copy first. Both names refer to the same plugin.
+3. Copy `MrMzMkr_StillLife_Pictures_Centered.asi` beside `Sims2EP9.exe`.
 4. Start the game and choose **Paint Still Life** on an easel. The plugin reads the available screen area each time the viewfinder opens. Changing resolution requires no file swap.
 
 The plugin checks the executable build and the original viewfinder function before activating. If an update changes either, the plugin may remain inactive. See the [tested build and compatibility checks](docs/How-it-works.md#legacy-collection).
