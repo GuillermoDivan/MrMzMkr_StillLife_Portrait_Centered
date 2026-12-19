@@ -64,8 +64,6 @@ Each package sets the starting position for a newly created viewfinder. A reused
 2. Drag the frame and repeat. The captured area should follow the frame. Press **Esc** on a separate attempt to check cancellation.
 3. With the **Luminous Pro Antique Camera**, try **Shoot Picture → Portrait → Normal** and **Shoot Picture → Landscape → Normal**. To keep a print, switch to Buy Mode and use the hand tool to take it from the side of the camera.
 
-For an Ultimate Collection test report, include the game resolution, windowed or full-screen mode, UI replacements, the interaction used, and whether the frame and final crop matched. A screenshot of each makes an offset easier to identify.
-
 ## Remove the mod
 
 Close the game and remove the single ASI or package you installed. Keep any shared loader used by other mods. No save conversion is required.
