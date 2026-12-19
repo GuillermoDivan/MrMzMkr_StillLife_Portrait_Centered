@@ -1,0 +1,5 @@
+# Offline integration tests only. Players need no Python dependencies.
+numpy==2.5.5
+pefile==2024.8.26
+Pillow==12.3.0
+unicorn==2.1.4

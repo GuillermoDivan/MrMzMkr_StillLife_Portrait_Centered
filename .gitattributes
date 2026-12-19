@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.asi binary
+*.zip binary
+*.package binary
