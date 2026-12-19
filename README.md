@@ -4,6 +4,18 @@
 
 Start a still life with the green frame and crosshair in the middle of the screen. Drag the frame to refine the composition, press **C** to capture, or press **Esc** to cancel. The Artist career reward camera keeps both portrait and landscape photography. The easel keeps its vertical canvas.
 
+## Legacy Collection screenshots
+
+**Paint Still Life**
+
+[![The centered green painting frame and crosshair around a Sim at an easel](docs/screenshots/paint-still-life.png)](docs/screenshots/paint-still-life.png)
+
+| Shoot Picture → Portrait | Shoot Picture → Landscape |
+| :---: | :---: |
+| [![Vertical photo frame centered on the screen with two Sims and a tripod in view](docs/screenshots/portrait-photo.png)](docs/screenshots/portrait-photo.png) | [![Horizontal photo frame centered on a Sim behind a tripod camera](docs/screenshots/landscape-photo.png)](docs/screenshots/landscape-photo.png) |
+
+Select any screenshot to see it at full size.
+
 ## Choose your edition
 
 **Install one version only.** The files are specific to each edition. On GitHub, open the file in the table and select **Download raw file**.
